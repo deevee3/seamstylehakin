@@ -35,7 +35,7 @@ export default function HeroSection() {
           </Button>
           <Button asChild size="lg" variant="outline" className="bg-transparent text-white border-white hover:bg-white hover:text-black font-bold">
             <Link href="#gallery">
-              View Our Work <ArrowDown className="ml-2 h-4 w-4" />
+              View Hakim's Work <ArrowDown className="ml-2 h-4 w-4" />
             </Link>
           </Button>
         </div>

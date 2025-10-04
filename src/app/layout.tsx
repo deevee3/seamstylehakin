@@ -4,7 +4,7 @@ import { Toaster } from "@/components/ui/toaster"
 import { cn } from '@/lib/utils';
 
 export const metadata: Metadata = {
-  title: 'SeamStyle Portfolio',
+  title: 'Hakim Portfolio',
   description: 'A sleek and elegant portfolio for a seamstress, designed to showcase beautiful visual work.',
 };
 

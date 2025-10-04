@@ -54,7 +54,7 @@ export function ContactForm() {
     
     toast({
       title: "Message Sent!",
-      description: "Thank you for reaching out. We'll be in touch soon.",
+      description: "Thank you for reaching out. Hakim will be in touch soon.",
     });
 
     form.reset();
@@ -98,7 +98,7 @@ export function ContactForm() {
               <FormLabel>Message</FormLabel>
               <FormControl>
                 <Textarea
-                  placeholder="Tell us about your project or inquiry..."
+                  placeholder="Tell Hakim about your project or inquiry..."
                   className="min-h-[120px]"
                   {...field}
                 />

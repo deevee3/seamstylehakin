@@ -7,7 +7,7 @@ export default function ContactSection() {
         <div className="max-w-3xl mx-auto text-center">
           <h2 className="text-4xl md:text-5xl font-headline text-foreground">Get in Touch</h2>
           <p className="mt-4 text-lg text-muted-foreground">
-            Have a project in mind or need a consultation? Fill out the form below, and we'll get back to you as soon as possible.
+            Have a project in mind or need a consultation? Fill out the form below, and Hakim will respond as soon as possible.
           </p>
         </div>
         <div className="max-w-xl mx-auto mt-12">

@@ -1,8 +1,8 @@
-# **App Name**: SeamStyle Portfolio
+# **App Name**: Hakim Portfolio
 
 ## Core Features:
 
-- Instagram Feed Display: Display a dynamic feed of the seamstress's latest Instagram posts, updated in real time. Uses the Instagram API.
+- Instagram Feed Display: Display a dynamic feed of Hakim's latest Instagram posts, updated in real time. Uses the Instagram API.
 - Project Gallery: Showcase high-resolution photos of completed projects in a dedicated gallery, each with detailed descriptions of the work done and materials used.
 - Contact Form: An integrated contact form allows potential clients to easily reach out for inquiries and custom orders.
 - Image Optimization Tool: Use AI tool to suggest compressed file sizes so the images display quickly and save storage space.

@@ -12,7 +12,7 @@ export default function InstagramSection() {
         <div className="text-center mb-12">
           <h2 className="text-4xl md:text-5xl font-headline text-secondary-foreground">Latest on Instagram</h2>
           <p className="mt-4 max-w-2xl mx-auto text-lg text-secondary-foreground/80">
-            Follow our journey and see behind-the-scenes content @SeamStyle.
+            Follow Hakim's journey and see behind-the-scenes content @Hakim.
           </p>
         </div>
         <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4">

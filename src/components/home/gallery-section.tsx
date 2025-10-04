@@ -9,9 +9,9 @@ export default function GallerySection() {
     <section id="gallery" className="py-16 sm:py-24 bg-background">
       <div className="container mx-auto px-4">
         <div className="text-center mb-12">
-          <h2 className="text-4xl md:text-5xl font-headline text-foreground">Our Work</h2>
+          <h2 className="text-4xl md:text-5xl font-headline text-foreground">Hakim's Work</h2>
           <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
-            A selection of our favorite custom pieces and alterations.
+            A selection of Hakim's favorite custom pieces and alterations.
           </p>
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
